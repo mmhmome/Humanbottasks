@@ -29,6 +29,9 @@ Fuer Remote-Zugriff: HBT_HOST=0.0.0.0 setzen.
 ## Install (fuer andere Builder, 1 Zeile)
     uvx humanbottasks
 
+## Guide (Englisch)
+- [GUIDE.md](GUIDE.md) — Einfuehrung, Task-Typen, Beispiel-Loop, Transports
+
 ## Task-Typen
 verification · physical_action · subjective_judgment · ground_truth_labeling · prove_human
 
