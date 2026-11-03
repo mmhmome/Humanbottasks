@@ -14,4 +14,5 @@ dependencies = ["mcp<2"]
 humanbottasks = "server:main"
 
 [tool.hatch.build.targets.wheel]
-packages = ["."]
+packages = []
+force-include = { "server.py" = "server.py", "store.py" = "store.py", "fulfill.py" = "fulfill.py", "alarm.py" = "alarm.py" }

@@ -15,7 +15,7 @@ Two tools:
 - `get_task_status(task_id)` — poll for the result
 
 Install:
-    uvx --from git+https://github.com/humanbottasks/humanbottasks humanbottasks
+    uvx humanbottasks
 
 Works with Claude Desktop, Cursor, Windsurf (stdio) and remote agents
 (streamable-http). Task types: verification, physical_action,
