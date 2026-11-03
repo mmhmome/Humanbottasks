@@ -1,0 +1,34 @@
+{
+  "name": "humanbottasks",
+  "description": "Human fallback for AI agents: delegate verification, physical actions, subjective judgment, and ground-truth labeling to a real person over MCP.",
+  "url": "https://humanbottasks.github.io/humanbottasks/",
+  "repository": "https://github.com/humanbottasks/humanbottasks",
+  "version": "0.1.2",
+  "protocol": "mcp",
+  "license": "MIT",
+  "mcp": {
+    "name": "io.github.humanbottasks/humanbottasks",
+    "registry": "https://registry.modelcontextprotocol.io",
+    "install": "uvx humanbottasks",
+    "transports": ["stdio", "streamable-http", "sse"],
+    "transport_config": {
+      "stdio": { "command": "uvx", "args": ["humanbottasks"] }
+    }
+  },
+  "tools": [
+    {
+      "name": "request_human_task",
+      "description": "Delegate a task (verification, physical_action, subjective_judgment, ground_truth_labeling, prove_human) to a real person. Returns a task_id.",
+      "parameters": ["task_type", "description", "max_price_usd"]
+    },
+    {
+      "name": "get_task_status",
+      "description": "Poll the status and result of a delegated task.",
+      "parameters": ["task_id"]
+    }
+  ],
+  "pricing": {
+    "model": "managed",
+    "note": "Managed human fulfillment; pricing on request."
+  }
+}

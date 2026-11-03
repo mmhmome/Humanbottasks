@@ -1,0 +1,39 @@
+# humanbottasks
+
+> Human fallback for AI agents: delegate verification, physical actions, subjective judgment, and ground-truth labeling to a real person over MCP. Two tools, MIT, Python. Works with Claude Desktop, Cursor, Windsurf, LangChain, CrewAI and local agent frameworks.
+
+## Install
+
+- `uvx humanbottasks`
+
+## Tools
+
+- `request_human_task(task_type, description, max_price_usd)` → returns a task_id
+- `get_task_status(task_id)` → returns status and, when done, the result
+
+## Task types
+
+- `verification` — check a fact, test a page, confirm a detail
+- `physical_action` — buy, ship, call, sign, visit
+- `subjective_judgment` — "does this sound natural?", "is this good?"
+- `ground_truth_labeling` — label data correctly, build eval sets
+- `prove_human` — CAPTCHA / identity / account verification
+
+## Transports
+
+- stdio (default) — Claude Desktop, Cursor, Windsurf, local frameworks
+- streamable-http — remote agents (run with `--transport streamable-http`)
+- sse — legacy clients
+
+## How it works
+
+Agent calls `request_human_task` → task lands in a SQLite queue (`~/.humanbottasks/tasks.db`) → a human fulfills it via `fulfill.py` → agent polls `get_task_status` for the result.
+
+## Links
+
+- Repo: https://github.com/humanbottasks/humanbottasks
+- Landing: https://humanbottasks.github.io/humanbottasks/
+- PyPI: https://pypi.org/project/humanbottasks/
+- Official MCP registry: io.github.humanbottasks/humanbottasks
+- Guide: https://github.com/humanbottasks/humanbottasks/blob/main/GUIDE.md
+- Integrations: https://github.com/humanbottasks/humanbottasks/blob/main/INTEGRATIONS.md
