@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+dist/
+tasks.db
+*.log
+uv.lock

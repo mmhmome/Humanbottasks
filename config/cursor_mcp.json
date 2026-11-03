@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "humanbottasks": {
+      "command": "C:\\Users\\marku\\humanbottasks\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\Users\\marku\\humanbottasks\\server.py"]
+    }
+  }
+}

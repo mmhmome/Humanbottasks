@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>humanbottasks — Human fallback for AI agents</title>
+<meta name="description" content="Delegate anything your AI agent can't do — verification, physical actions, subjective judgment — to a real human over MCP.">
+<style>
+  :root { --bg:#0a0a0f; --fg:#e8e8f0; --muted:#9a9ab0; --accent:#7c5cff; --accent2:#00d4aa; --card:#14141d; --border:#26263a; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--fg); font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.6; }
+  a { color:var(--accent2); text-decoration:none; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  header { padding:32px 0; border-bottom:1px solid var(--border); }
+  .logo { font-weight:800; font-size:20px; letter-spacing:-0.5px; }
+  .logo span { color:var(--accent); }
+  .hero { padding:72px 0 48px; }
+  h1 { font-size:44px; line-height:1.15; letter-spacing:-1px; font-weight:800; }
+  h1 .grad { background:linear-gradient(90deg,var(--accent),var(--accent2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .sub { margin-top:20px; font-size:20px; color:var(--muted); max-width:640px; }
+  .cta { margin-top:32px; display:flex; gap:12px; flex-wrap:wrap; }
+  .btn { padding:12px 24px; border-radius:8px; font-weight:600; font-size:15px; display:inline-block; }
+  .btn-primary { background:var(--accent); color:#fff; }
+  .btn-ghost { border:1px solid var(--border); color:var(--fg); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; padding:48px 0; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:24px; }
+  .card h3 { font-size:17px; margin-bottom:8px; }
+  .card p { color:var(--muted); font-size:15px; }
+  .code { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px 24px; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:14px; overflow-x:auto; color:#c9d1ff; margin:24px 0; }
+  .code .c { color:var(--muted); }
+  .steps { padding:32px 0; counter-reset:step; }
+  .step { display:flex; gap:16px; align-items:flex-start; margin-bottom:24px; }
+  .step .n { background:var(--accent); color:#fff; border-radius:50%; width:32px; height:32px; display:flex; align-items:center; justify-content:center; font-weight:700; flex-shrink:0; }
+  .step h4 { margin-bottom:4px; }
+  .step p { color:var(--muted); }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; padding:24px 0 48px; }
+  .chip { border:1px solid var(--border); color:var(--muted); border-radius:999px; padding:6px 14px; font-size:13px; }
+  footer { border-top:1px solid var(--border); padding:32px 0; color:var(--muted); font-size:14px; }
+  .h2 { font-size:28px; letter-spacing:-0.5px; font-weight:700; margin-top:8px; }
+</style>
+</head>
+<body>
+  <header><div class="wrap"><div class="logo">human<span>bot</span>tasks</div></div></header>
+
+  <section class="hero"><div class="wrap">
+    <h1>Your agent can't do everything.<br><span class="grad">Now it can ask a human.</span></h1>
+    <p class="sub">humanbottasks is a managed human-service layer for AI agents. Delegate verification, physical actions and subjective judgment to a real person — over MCP, one line.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://github.com/humanbottasks/humanbottasks">Get started</a>
+      <a class="btn btn-ghost" href="#install">View install</a>
+    </div>
+  </div></section>
+
+  <section class="wrap">
+    <div class="grid">
+      <div class="card"><h3>Delegate anything</h3><p>Verification, phone calls, purchases, data labeling, subjective judgment — whatever the model can't or shouldn't do itself.</p></div>
+      <div class="card"><h3>Standard MCP</h3><p>Works with Claude Desktop, Cursor, Windsurf and any local agent framework. stdio for local, HTTP for remote.</p></div>
+      <div class="card"><h3>You stay in control</h3><p>A real human fulfills the task; your agent polls the result. You set the max price per task.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="install">
+    <div class="h2">Install</div>
+    <div class="code"><span class="c"># one command</span><br>uvx humanbottasks</div>
+    <div class="code"><span class="c"># MCP client config (Claude Desktop / Cursor / Windsurf)</span><br>{"mcpServers":{"humanbottasks":{"command":"uvx","args":["humanbottasks"]}}}</div>
+  </section>
+
+  <section class="wrap">
+    <div class="h2">How it works</div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><h4>Agent delegates</h4><p>The agent calls request_human_task with a description and max price.</p></div></div>
+      <div class="step"><div class="n">2</div><div><h4>Human fulfills</h4><p>A real person does the task and submits the result.</p></div></div>
+      <div class="step"><div class="n">3</div><div><h4>Agent reads the result</h4><p>The agent polls get_task_status and continues with the answer.</p></div></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="h2">Task types</div>
+    <div class="chips">
+      <span class="chip">verification</span>
+      <span class="chip">physical_action</span>
+      <span class="chip">subjective_judgment</span>
+      <span class="chip">ground_truth_labeling</span>
+      <span class="chip">prove_human</span>
+    </div>
+  </section>
+
+  <footer><div class="wrap">humanbottasks — human fallback for AI agents. © 2026</div></footer>
+</body>
+</html>
