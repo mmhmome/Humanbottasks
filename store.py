@@ -1,7 +1,8 @@
 """SQLite-Task-Queue fuer humanbottasks (minimales MVP)."""
 import sqlite3, uuid, time, os
 
-DB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "tasks.db")
+_DB_ENV = os.environ.get("HBT_DB")
+DB = _DB_ENV if _DB_ENV else os.path.join(os.path.expanduser("~"), ".humanbottasks", "tasks.db")
 
 
 def _conn():
@@ -11,6 +12,7 @@ def _conn():
 
 
 def init():
+    os.makedirs(os.path.dirname(DB), exist_ok=True)
     with _conn() as c:
         c.execute("""CREATE TABLE IF NOT EXISTS tasks (
             id TEXT PRIMARY KEY,
