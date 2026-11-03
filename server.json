@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.humanbottasks/humanbottasks",
+  "title": "humanbottasks",
+  "description": "Human fallback for AI agents: delegate tasks to a human over MCP.",
+  "websiteUrl": "https://humanbottasks.github.io/humanbottasks/",
+  "repository": {
+    "url": "https://github.com/humanbottasks/humanbottasks",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "humanbottasks",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
