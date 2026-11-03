@@ -33,6 +33,7 @@ Fuer Remote-Zugriff: HBT_HOST=0.0.0.0 setzen.
 
 ## Guide (Englisch)
 - [GUIDE.md](GUIDE.md) — Einfuehrung, Task-Typen, Beispiel-Loop, Transports
+- [INTEGRATIONS.md](INTEGRATIONS.md) — LangChain / CrewAI / n8n / Dify Beispiele
 
 ## Task-Typen
 verification · physical_action · subjective_judgment · ground_truth_labeling · prove_human
