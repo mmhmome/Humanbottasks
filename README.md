@@ -1,5 +1,7 @@
 # humanbottasks
 
+mcp-name: io.github.humanbottasks/humanbottasks
+
 Gemanagter Human-Service-Layer fuer AI-Agenten. Ein AI-Agent delegiert ueber MCP
 eine Aufgabe, die er nicht selbst kann, an einen Menschen; der Mensch erledigt
 sie, der Agent ruft das Ergebnis ab.
