@@ -26,6 +26,9 @@ sie, der Agent ruft das Ergebnis ab.
 Host/Port via Umgebungsvariablen: HBT_HOST (default 127.0.0.1), HBT_PORT (default 8000).
 Fuer Remote-Zugriff: HBT_HOST=0.0.0.0 setzen.
 
+## Install (fuer andere Builder, 1 Zeile)
+    uvx --from git+https://github.com/humanbottasks/humanbottasks humanbottasks
+
 ## Task-Typen
 verification · physical_action · subjective_judgment · ground_truth_labeling · prove_human
 

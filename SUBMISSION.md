@@ -28,10 +28,10 @@ streamable-http (remote agents).
 human-in-the-loop, task-delegation, human-fallback, agent-tools, mcp
 
 ## Install
-uvx humanbottasks
+uvx --from git+https://github.com/humanbottasks/humanbottasks humanbottasks
 
 ## MCP client config
-{"mcpServers":{"humanbottasks":{"command":"uvx","args":["humanbottasks"]}}}
+{"mcpServers":{"humanbottasks":{"command":"uvx","args":["--from","git+https://github.com/humanbottasks/humanbottasks","humanbottasks"]}}}
 
 ## Use cases (fuer Directory-Description)
 - Prove a claim before the agent states it (verification)
