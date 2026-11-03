@@ -15,10 +15,9 @@ import store as q
 
 
 async def main():
-    # Lokalen Server spawnen (fuer die Fix-Verifikation).
-    # Fuer den Test gegen das PyPI-Package stattdessen:
-    #   StdioServerParameters(command="uvx", args=["humanbottasks"])
-    params = StdioServerParameters(command=sys.executable, args=["server.py"])
+    # Test gegen das gepublishte PyPI-Package (0.1.1 mit DB-Fix)
+    # --refresh erzwingt Neuaufloesung (sonst greift uvx auf gecachtes 0.1.0 zurueck)
+    params = StdioServerParameters(command="uvx", args=["--refresh", "humanbottasks"])
     async with stdio_client(params) as (read, write):
         async with ClientSession(read, write) as session:
             await session.initialize()
