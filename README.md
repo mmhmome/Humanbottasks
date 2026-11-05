@@ -6,6 +6,9 @@ Gemanagter Human-Service-Layer fuer AI-Agenten. Ein AI-Agent delegiert ueber MCP
 eine Aufgabe, die er nicht selbst kann, an einen Menschen; der Mensch erledigt
 sie, der Agent ruft das Ergebnis ab.
 
+[![humanbottasks on mcprush](https://mcprush.com/badge/humanbottasks-mcp/score.svg)](https://mcprush.com/to/humanbottasks-mcp?ref=badge)
+[![humanbottasks MCP server](https://glama.ai/mcp/servers/humanbottasks/humanbottasks/badges/score.svg)](https://glama.ai/mcp/servers/humanbottasks/humanbottasks)
+
 ## MVP-Status
 - `server.py`   MCP-Server (Tools: request_human_task, get_task_status)
 - `store.py`    SQLite-Queue (tasks.db)
