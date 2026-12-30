@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "humanbottasks"
-version = "0.1.2"
+version = "0.1.3"
 description = "Human fallback for AI agents: delegate tasks a model can't do to a human, over MCP."
 readme = "README.md"
 requires-python = ">=3.10"
