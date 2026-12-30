@@ -30,4 +30,4 @@ couldn't verify, with no clean way to hand off the parts only a human can do.
 So I built the handoff. Would love feedback — especially on which task types
 matter most to you.
 
-Repo: https://github.com/humanbottasks/humanbottasks
+Repo: https://github.com/mmhmome/Humanbottasks

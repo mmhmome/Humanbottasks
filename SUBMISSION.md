@@ -41,4 +41,4 @@ uvx humanbottasks
 - CAPTCHA / account / identity checks (prove_human)
 
 ## Repo
-https://github.com/humanbottasks/humanbottasks
+https://github.com/mmhmome/Humanbottasks

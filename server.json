@@ -3,9 +3,9 @@
   "name": "io.github.humanbottasks/humanbottasks",
   "title": "humanbottasks",
   "description": "Human fallback for AI agents: delegate tasks to a human over MCP.",
-  "websiteUrl": "https://humanbottasks.github.io/humanbottasks/",
+  "websiteUrl": "https://mmhmome.github.io/Humanbottasks/",
   "repository": {
-    "url": "https://github.com/humanbottasks/humanbottasks",
+    "url": "https://github.com/mmhmome/Humanbottasks",
     "source": "github"
   },
   "version": "0.1.2",

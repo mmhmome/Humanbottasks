@@ -71,6 +71,6 @@ python fulfill.py done <task_id> "<result>"
 
 ## Links
 
-- Repo: https://github.com/humanbottasks/humanbottasks
+- Repo: https://github.com/mmhmome/Humanbottasks
 - Landing: https://humanbottasks.github.io/humanbottasks/
 - PyPI: https://pypi.org/project/humanbottasks/

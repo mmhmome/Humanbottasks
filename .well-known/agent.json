@@ -2,7 +2,7 @@
   "name": "humanbottasks",
   "description": "Human fallback for AI agents: delegate verification, physical actions, subjective judgment, and ground-truth labeling to a real person over MCP.",
   "url": "https://humanbottasks.github.io/humanbottasks/",
-  "repository": "https://github.com/humanbottasks/humanbottasks",
+  "repository": "https://github.com/mmhmome/Humanbottasks",
   "version": "0.1.2",
   "protocol": "mcp",
   "license": "MIT",
